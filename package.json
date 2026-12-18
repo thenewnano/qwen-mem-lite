@@ -267,12 +267,12 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^5.1.2",
-    "acorn": "8.19.0",
-    "eslint": "^10.15.0",
+    "acorn": "8.19.2",
+    "eslint": "^10.17.0",
     "fast-check": "^4.11.0",
-    "knip": "^6.48.0",
+    "knip": "^6.56.0",
     "picomatch": "^4.0.4",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "vitest": "^5.1.2"
   }
 }
